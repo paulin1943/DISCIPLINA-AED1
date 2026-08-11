@@ -1,2 +1,2 @@
 # DISCIPLINA-AED1
-Exercícios 
+Exercícios AED
